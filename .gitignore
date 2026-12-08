@@ -3,3 +3,10 @@ solusi/
 src/
 RPS_MK_IF25-22014.pdf
 .DS_Store
+
+# File dan folder hasil instalasi
+**/.venv/
+**/__pycache__/
+**/.next/
+**/node_modules/
+**/*.pyc
